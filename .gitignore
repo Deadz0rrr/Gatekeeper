@@ -1,0 +1,9 @@
+.obsidian/
+.trash/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+.terraform/
+plan.json
+*.tfvars
+*.tfvars.json
