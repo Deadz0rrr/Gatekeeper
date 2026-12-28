@@ -7,3 +7,6 @@ terraform.tfstate.backup
 plan.json
 *.tfvars
 *.tfvars.json
+.venv/
+__pycache__/
+.pytest_cache/
